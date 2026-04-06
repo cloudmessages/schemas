@@ -1,0 +1,22 @@
+{
+  "specversion": "0.1",
+  "id": "qres-2222",
+  "source": "urn:service:customer-read-model",
+  "type": "com.cloudmessages.queryresult",
+  "time": "2026-04-06T11:59:01Z",
+  "queryid": "qry-2222",
+  "requestid": "req-123",
+  "correlationid": "corr-789",
+  "status": "completed",
+  "complete": true,
+  "data": {
+    "customerId": "cust-1001",
+    "name": "Jane Doe",
+    "address": {
+      "line1": "8 Queen Street",
+      "city": "London",
+      "postalCode": "SW1A 1AA",
+      "country": "GB"
+    }
+  }
+}

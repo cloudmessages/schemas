@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cloudmessages.dev/schemas/cloudqueryresults-envelope.schema.json",
+  "title": "CloudQueryResult Envelope",
+  "type": "object",
+  "required": ["specversion", "id", "source", "type", "time", "queryid", "status"],
+  "properties": {
+    "specversion": { "type": "string" },
+    "id": { "type": "string" },
+    "source": { "type": "string" },
+    "type": { "type": "string" },
+    "time": { "type": "string", "format": "date-time" },
+    "queryid": { "type": "string" },
+    "status": { "type": "string", "enum": ["accepted", "completed", "partial", "failed", "deferred"] },
+    "requestid": { "type": "string" },
+    "correlationid": { "type": "string" },
+    "resultschema": { "type": "string" },
+    "data": {},
+    "page": { "type": ["integer", "string"] },
+    "nextcursor": { "type": "string" },
+    "partial": { "type": "boolean" },
+    "complete": { "type": "boolean" },
+    "links": { "type": "object" }
+  },
+  "additionalProperties": true
+}

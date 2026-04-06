@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cloudmessages.dev/schemas/cloudcommandresponses-envelope.schema.json",
+  "title": "CloudCommandResponse Envelope",
+  "type": "object",
+  "required": ["specversion", "id", "source", "type", "time", "commandid", "status"],
+  "properties": {
+    "specversion": { "type": "string" },
+    "id": { "type": "string" },
+    "source": { "type": "string" },
+    "type": { "type": "string" },
+    "time": { "type": "string", "format": "date-time" },
+    "commandid": { "type": "string" },
+    "status": { "type": "string", "enum": ["accepted", "rejected", "completed", "failed", "deferred"] },
+    "requestid": { "type": "string" },
+    "correlationid": { "type": "string" },
+    "causationid": { "type": "string" },
+    "resourceid": { "type": "string" },
+    "reasoncode": { "type": "string" },
+    "message": { "type": "string" },
+    "result": {},
+    "expectedcompletiontime": { "type": "string", "format": "date-time" },
+    "links": { "type": "object" }
+  },
+  "additionalProperties": true
+}

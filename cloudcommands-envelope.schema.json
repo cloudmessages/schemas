@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cloudmessages.dev/schemas/cloudcommands-envelope.schema.json",
+  "title": "CloudCommand Envelope",
+  "type": "object",
+  "required": ["specversion", "id", "source", "type", "time", "data", "commandname", "operation", "target"],
+  "properties": {
+    "specversion": { "type": "string", "description": "Envelope specification version." },
+    "id": { "type": "string" },
+    "source": { "type": "string" },
+    "type": { "type": "string" },
+    "time": { "type": "string", "format": "date-time" },
+    "data": { "description": "Implementation-defined command payload." },
+    "subject": { "type": "string" },
+    "datacontenttype": { "type": "string" },
+    "dataschema": { "type": "string" },
+    "correlationid": { "type": "string" },
+    "causationid": { "type": "string" },
+    "requestid": { "type": "string" },
+    "traceparent": { "type": "string" },
+    "tracestate": { "type": "string" },
+    "commandname": { "type": "string" },
+    "operation": { "type": "string", "enum": ["create", "update", "delete", "upsert", "action"] },
+    "target": { "type": "string" },
+    "responseaddress": { "type": "string" },
+    "idempotencykey": { "type": "string" },
+    "expectedversion": { "type": ["integer", "string"] },
+    "ttl": { "type": ["string", "integer"] }
+  },
+  "additionalProperties": true
+}

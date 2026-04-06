@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cloudmessages.dev/schemas/cloudqueries-envelope.schema.json",
+  "title": "CloudQuery Envelope",
+  "type": "object",
+  "required": ["specversion", "id", "source", "type", "time", "data", "queryname", "target", "responsemode"],
+  "properties": {
+    "specversion": { "type": "string" },
+    "id": { "type": "string" },
+    "source": { "type": "string" },
+    "type": { "type": "string" },
+    "time": { "type": "string", "format": "date-time" },
+    "data": {},
+    "subject": { "type": "string" },
+    "datacontenttype": { "type": "string" },
+    "dataschema": { "type": "string" },
+    "correlationid": { "type": "string" },
+    "causationid": { "type": "string" },
+    "requestid": { "type": "string" },
+    "traceparent": { "type": "string" },
+    "tracestate": { "type": "string" },
+    "queryname": { "type": "string" },
+    "target": { "type": "string" },
+    "responsemode": { "type": "string", "enum": ["sync", "async", "stream", "batch"] },
+    "responseaddress": { "type": "string" },
+    "ttl": { "type": ["string", "integer"] }
+  },
+  "additionalProperties": true
+}
